@@ -11,5 +11,6 @@ Juego en el cual consiste en prender todas las luces mediante una serie de pasos
 
 ### Juego del 21
 Juego en el cual tienes que pedir cartas y no pasarte de 21.
+Para ejecutarlo es necesario python 3 y el archivo del programa.
 
 ### Memorama 1D
