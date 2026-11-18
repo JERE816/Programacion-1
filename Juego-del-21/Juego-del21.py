@@ -1,5 +1,6 @@
 #Author:Jose Eduardo Rivera Encinas
-#Este programa es el juego del blackjack.
+#Este programa es el juego del blackjack, al inicio de la partida, tomas 2 cartas, 
+#si tu puntuacion es 21 y la del rival no te iguala ganas, de otra manera tomas cartas hasta alcanzar 21 sin pasarte.
 
 import random
 #Juego_21
