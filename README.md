@@ -13,4 +13,7 @@ Juego en el cual consiste en prender todas las luces mediante una serie de pasos
 Juego en el cual tienes que pedir cartas y no pasarte de 21.
 Para ejecutarlo es necesario python 3 y el archivo del programa.
 
-### Memorama 1D
+### Buscaminas
+Este juego fue mi proyecto de programacion 1,
+su objetivo es limpiar el tablero sin encontrarse con una mina,
+es necesario marcar todas las minas para ganar.
